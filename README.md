@@ -206,8 +206,6 @@ graph TB
         style LangChain fill:#E6FFCC,stroke:#66BB66,stroke-width:2px,color:#000,font-weight:bold
         style Langgraph fill:#E6FFCC,stroke:#66BB66,stroke-width:2px,color:#000,font-weight:bold
         LLM[LLM Service]
-        LangChain[LangChain]
-        Langgraph[Langgraph]
     end
 
     subgraph Data Storage
