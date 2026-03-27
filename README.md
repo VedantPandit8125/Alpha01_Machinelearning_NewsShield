@@ -222,8 +222,6 @@ graph TB
     API -->|Process| Analyzer
     Analyzer -->|Analysis| CNEngine
     CNEngine -->|Generates| LLM
-    LLM -->|Uses| LangChain
-    LLM -->|Uses| Langgraph
     API -->|Manages| Context
     CNEngine -->|Stores| VectorDB
     API -->|Responses| UI
